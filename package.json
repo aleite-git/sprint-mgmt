@@ -1,0 +1,46 @@
+{
+  "name": "sprint-mgmt",
+  "version": "0.1.0",
+  "description": "File-based sprint + ticket management for Claude-driven (or human-driven) projects. Markdown is the database.",
+  "type": "module",
+  "bin": {
+    "sprint-mgmt": "./bin/sprint-mgmt"
+  },
+  "main": "./cli.mjs",
+  "files": [
+    "bin/",
+    "lib/",
+    "commands/",
+    "cli.mjs",
+    ".sprint-mgmt.config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test '__tests__/**/*.test.mjs'",
+    "start": "node ./cli.mjs"
+  },
+  "keywords": [
+    "sprint",
+    "ticket",
+    "agile",
+    "markdown",
+    "cli",
+    "claude",
+    "ai-agent",
+    "project-management"
+  ],
+  "author": "aleite-git",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aleite-git/sprint-mgmt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aleite-git/sprint-mgmt/issues"
+  },
+  "homepage": "https://github.com/aleite-git/sprint-mgmt#readme"
+}

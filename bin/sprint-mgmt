@@ -1,0 +1,13 @@
+#!/usr/bin/env node
+// sprint-mgmt CLI entry point. Used as the `bin` field by package.json
+// so `npx sprint-mgmt …` and `sprint-mgmt …` (when installed -g) both
+// resolve here.
+//
+// The CLI logic lives in ../cli.mjs (kept separate so it stays
+// importable from tests + alternate entry points).
+
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+await import(resolve(__dirname, '..', 'cli.mjs'));
